@@ -1,16 +1,24 @@
-## Hi there 👋
+# Good evening, I'm CoralPiston48
 
-<!--
-**CoralPiston48/CoralPiston48** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ship small, ship often. Build engineer.
 
-Here are some ideas to get you started:
+### Random fact
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- ⚡ I once fixed a bug by deleting code.
+
+### A few things about me
+
+- 💬 Ask me about APIs
+- 🌱 Learning Russian and Japanese
+
+### Away from the keyboard
+
+- Into swimming
+- Collecting hobbies faster than time
+
+### These days
+
+- 🧪 Exploring CSS
+- 🔨 Building a browser extension
+
+_Have a good one!_
